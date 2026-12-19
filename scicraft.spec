@@ -1,7 +1,7 @@
 Summary:	A powerful open source data analysis software
 Name:		scicraft
 Version:	1.0.2
-Release:	7
+Release:	8
 License:	GPLv2
 Group:		Sciences/Other
 URL:		https://www.scicraft.org/
